@@ -103,33 +103,61 @@ cm_emoteControl
 -----------------------
 
 *MyHead - 1
+
 *Cower - 2
+
 *Smack - 4
+
 *Enraged - 8
+
 *Victory - 16
+
 *Victory2 - 32
+
 *Victory3 - 64
+
 *Swirl - 128
+
 *Dance - 256
+
 *Dance2 - 512
+
 *Dance3 - 1024
+
 *Punch - 2048
+
 *Intimidate - 4096
+
 *Slash - 8192
+
 *Sit - 16384
+
 *Sit2 - 32768
+
 *Point - 65536
+
 *Kneel2 - 131072
+
 *Kneel - 262144
+
 *LayDown - 524288
+
 *BreakDance - 1048576
+
 *Cheer - 2097152
+
 *Surrender - 4194304
+
 *HeadShake - 8388608
+
 *HeadNod - 16777216
+
 *aTease - 33554432
+
 *ComeOn - 67108864
+
 *Kiss - 134217728
+
 *Hug - 268435456
 
 -----------------------
@@ -139,22 +167,39 @@ g_forcePowerDisable
 -----------------------
 
 *FP_HEAL 1
+
 *FP_JUMP 2
+
 *FP_SPEED 4
+
 *FP_PUSH 8
+
 *FP_PULL 16
+
 *FP_MINDTRICK 32
+
 *FP_GRIP 64
+
 *FP_LIGHTNING 128
+
 *FP_RAGE 256
+
 *FP_PROTECT 512
+
 *FP_ABSORB 1024
+
 *FP_TEAM_HEAL 2048
+
 *FP_TEAM_FORCE 4096
+
 *FP_DRAIN 8192
+
 *FP_SEE 16384
+
 *FP_SABER_OFFENSE 32768
+
 *FP_SABER_DEFENSE 65536
+
 *FP_SABERTHROW 131072
 
 -----------------------
@@ -164,22 +209,39 @@ g_weaponDisable
 -----------------------
 
 *WP_STUN_BATON 2
+
 *WP_MELEE 4
+
 *WP_SABER 8
+
 *WP_BRYAR_PISTOL 16
+
 *WP_BLASTER 32
+
 *WP_DISRUPTOR 64
+
 *WP_BOWCASTER 128
+
 *WP_REPEATER 256
+
 *WP_DEMP2 512
+
 *WP_FLECHETTE 1024
+
 *WP_ROCKET_LAUNCHER 2048
+
 *WP_THERMAL 4096
+
 *WP_TRIP_MINE 8192
+
 *WP_DET_PACK 16384
+
 *WP_CONCUSSION 32768
+
 *WP_BRYAR_OLD 65536
+
 *WP_EMPLACED_GUN 131072
+
 *WP_TURRET 262144
 
 -----------------------
@@ -189,14 +251,25 @@ cm_restrictvote
 -----------------------
 
 *MAP_RESTART 1
+
 *NEXTMAP 2
+
 *MAP 4
+
 *G_GAMETYPE 8
+
 *KICK 16
+
 *CLIENTKICK 32
+
 *G_DOWARMUP 64
+
 *TIMELIMIT 128
+
 *FRAGLIMIT 256
+
 *MODCONTROL 512
+
 *SLEEP 1024
+
 *SILENCE 2048
