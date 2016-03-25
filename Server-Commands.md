@@ -1,6 +1,8 @@
 == SERVER COMMANDS ==
 
-You can use these commands in the server console on the computer you are hosting the server from.
+You can only use these commands in the server console on the computer you are hosting the server from.
+
+The server commands have the same arguments as the commands given in game. Please see admin commands section.
 
 * addip
 * removeip
