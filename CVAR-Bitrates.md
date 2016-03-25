@@ -10,12 +10,19 @@ dmflags
 -----------------------
 
 *No Falling Damage - 8
+
 *Fixed FOV - 16
+
 *No Footsteps - 32
+
 *JK2 Yellow DFA - 64
+
 *Easy Start Rolling - 512
+
 *JK2 Style Roll - 1024
+
 *No Slide on Head - 2048
+
 *Enable Macro Scanning - 4096
 
 -----------------------
@@ -25,36 +32,67 @@ cm_adminControl1, cm_adminControl2, cm_adminControl3, cm_adminControl4, cm_admin
 -----------------------
 
 *AdminTele - 1
+
 *Freeze - 2
+
 *Silence - 4
+
 *Protect - 8
+
 *amBan - 16
+
 *amKick - 32
+
 *NPC - 64
+
 *InsultSilence - 128
+
 *Terminator - 256
+
 *DemiGod - 512
+
 *AdminBan - 1024
+
 *Scale - 2048
+
 *Splat - 4096
+
 *Slay - 8192
+
 *GrantAdmin - 16384
+
 *ChangeMap - 32768
+
 *Empower - 65536
+
 *Rename - 131072
+
 *LockName - 262144
+
 *CSPrint - 524288
+
 *ForceTeam - 1048576
+
 *ChangeMode - 2097152
+
 *Monk - 4194304
+
 *Weather - 8388608
+
 *AddEffect - 16777216
+
 *Punish - 33554432
+
 *Sleep - 67108864
+
 *Slap - 134217728
+
 *LockTeam - 268435456
+
 *AddModel - 536870912
+
 *Who IP - 1073741824
+
 *AmVSTR - 2147483648
 
 -----------------------
