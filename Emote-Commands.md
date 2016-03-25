@@ -4,14 +4,14 @@ Emotions used in clanmod.
 
 All commands can have a /am prefix.
 
-*dance
-*dance2
-*dance3
-*taunt
-*cower
-*smack
-*swirl
-*kneel
+* dance
+* dance2
+* dance3
+* taunt
+* cower
+* smack
+* swirl
+* kneel
 *kneel2
 *point
 *breakdance
