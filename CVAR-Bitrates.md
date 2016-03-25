@@ -1,4 +1,5 @@
 == CVAR BITRATES ==
+
 These are used to control certain commands. Use the tools in the Tools folder that comes with the mod download to help.
 
 You can use the HTML bitrate calculator at http://newagesoldier.com/myfiles/bitrate_calculator.htm
