@@ -1,6 +1,6 @@
 ## Creating a tag (or release) of an older commit
 
-----------------------------------------
+***
 
 $ git tag -a v1.2 9fceb02 -m "Message here"
 
