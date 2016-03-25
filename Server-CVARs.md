@@ -1,8 +1,11 @@
 == SERVER CVARS ==
 
 *All weapon damages are customized in damages.cfg
+
 *All customizable sayings for admin commands in sayings.cfg
+
 *All bit values given in bitvalues.txt or use the corresponding calculator executable.
+
 *Visit the official website for more information.
 
 -----------------------
